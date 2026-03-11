@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="testDraggable" style="width: 100px; height: 100px; background-color: red; position: absolute;"></div>
+</body>
+<script src="bilsutils.js" type="module"></script>
+<script type="module">
+    import * as Utils from './bilsutils.js';
+    const testDraggable = document.getElementById('testDraggable');
+    Utils.makeDraggable(testDraggable);
+</script>
+</html>
