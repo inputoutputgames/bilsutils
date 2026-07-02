@@ -1,0 +1,21 @@
+{
+  "name": "bilsutils",
+  "version": "1.0.0",
+  "description": "",
+  "main": "bilsutils.js",
+  "scripts": {
+    "test": "live-server --port=8080"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/inputoutputgames/bilsutils.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/inputoutputgames/bilsutils/issues"
+  },
+  "homepage": "https://github.com/inputoutputgames/bilsutils#readme"
+}
